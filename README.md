@@ -107,6 +107,7 @@ A collective list of Iranian/Persian Datasets.
 * [اطلاعات پروازهای داخلی و خارجی ایران سال ۲۰۲۳](https://www.kaggle.com/datasets/mojikab3/iran-inbound-and-outbound-flights-2023)
 * [بیش از ۲ میلیون محصول و نظرات از سایت باسلام(۱۴۰۳)](https://www.kaggle.com/datasets/radeai/basalam-comments-and-products)
 * [بیش از ۱ میلیون محصول دیجیکالا(۱۴۰۳)](https://www.kaggle.com/datasets/radeai/digikala-comments-and-products)
+* [قیمت روزانه خودرو ایران (JSON/CSV)](https://github.com/Beig-Rules/iran-market-data)
 
 ## Environment
 * [زلزله در ایران](https://www.kaggle.com/datasets/mehrdat/irans-earthquakes)
