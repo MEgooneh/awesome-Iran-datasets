@@ -42,6 +42,7 @@ A collective list of Iranian/Persian Datasets.
 * [حروف الفبا با فونت های متفاوت](https://www.kaggle.com/datasets/sabermalek/plf50)
 * [دیتابیس وکال/صوتی جملات فارسی](https://www.kaggle.com/datasets/mansourehk/shemo-persian-speech-emotion-detection-database)
 * [تیتر استخدامی و مشاغل در ایران](https://www.kaggle.com/datasets/amirshnll/iranian-job-title)
+* [دیتاست ۱۷ سالهٔ بودجه‌بندی و میانهٔ درصدهای کنکور ارشد کامپیوتر، IT و علوم کامپیوتر (۱۳۸۶ تا ۱۴۰۵)](https://github.com/Mrostami97/konkur-computer-1406) - [Kaggle](https://www.kaggle.com/datasets/muhammadrostami/iran-computer-engineering-exam-konkur-1386-1405) - [Zenodo DOI](https://zenodo.org/records/25152419)
 
 ## Locations
 * [استان‌ها و شهرهای ایران](https://github.com/kmirzavaziri/iranCitiesDataset)
