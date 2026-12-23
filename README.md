@@ -82,6 +82,7 @@ A collective list of Iranian/Persian Datasets.
 * [قانون اساسی جمهوری اسلامی ایران](https://github.com/mehdisadeghi/iranconstitution)
 * [علائم ترافیکی و راهنمایی‌رانندگی ایران](https://www.kaggle.com/datasets/saraparsaseresht/persian-traffic-sign-dataset-ptsd)
 * [آمار روزانه اعتراضات ۱۴۰۱](https://www.kaggle.com/datasets/justin2028/daily-statistics-of-the-2022-iran-protests)
+* [مخزن داده‌های آماری ایران: ریزداده‌ی هزینه و درآمد خانوار، نیروی کار و سرشماری، سالنامه‌های آماری، قیمت‌ها، بانک مرکزی و گمرک](https://irdatahub.com)
 
 ## News
 * [اخبار فارسی](https://www.kaggle.com/datasets/amirshnll/persian-news-dataset)
