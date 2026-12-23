@@ -82,7 +82,12 @@ A collective list of Iranian/Persian Datasets.
 * [قانون اساسی جمهوری اسلامی ایران](https://github.com/mehdisadeghi/iranconstitution)
 * [علائم ترافیکی و راهنمایی‌رانندگی ایران](https://www.kaggle.com/datasets/saraparsaseresht/persian-traffic-sign-dataset-ptsd)
 * [آمار روزانه اعتراضات ۱۴۰۱](https://www.kaggle.com/datasets/justin2028/daily-statistics-of-the-2022-iran-protests)
-* [مخزن داده‌های آماری ایران: ریزداده‌ی هزینه و درآمد خانوار، نیروی کار و سرشماری، سالنامه‌های آماری، قیمت‌ها، بانک مرکزی و گمرک](https://irdatahub.com)
+* [سرشماری عمومی نفوس و مسکن، ریزداده‌ی افراد و خانوارها (۱۳۷۵، ۱۳۸۵، ۱۳۹۰ و ۱۳۹۵)](https://irdatahub.com/census/)
+* [هزینه و درآمد خانوارهای شهری و روستایی، ریزداده (۱۳۶۳ تا ۱۴۰۴)](https://irdatahub.com/heis/)
+* [نیروی کار، ریزداده‌ی فصلی اشتغال و بیکاری (۱۳۸۴ تا ۱۴۰۳)](https://irdatahub.com/lfs/)
+* [رفاه ایرانیان، نمونه‌ی ۲ درصدی در سطح فرد (۱۴۰۰، ۱۴۰۲ و ۱۴۰۵)](https://irdatahub.com/refah/)
+* [سالنامه‌های آماری کشور (۱۳۴۵ تا ۱۴۰۳، جدول‌های Excel از ۱۳۷۰)](https://irdatahub.com/yearbook/)
+* [قانون بودجه‌ی کل کشور و جدول‌های آن (۱۳۹۶ تا ۱۴۰۵)](https://irdatahub.com/budget/)
 
 ## News
 * [اخبار فارسی](https://www.kaggle.com/datasets/amirshnll/persian-news-dataset)
@@ -109,6 +114,15 @@ A collective list of Iranian/Persian Datasets.
 * [بیش از ۲ میلیون محصول و نظرات از سایت باسلام(۱۴۰۳)](https://www.kaggle.com/datasets/radeai/basalam-comments-and-products)
 * [بیش از ۱ میلیون محصول دیجیکالا(۱۴۰۳)](https://www.kaggle.com/datasets/radeai/digikala-comments-and-products)
 * [قیمت روزانه خودرو ایران (JSON/CSV)](https://github.com/Beig-Rules/iran-market-data)
+* [شاخص ماهانه‌ی قیمت مصرف‌کننده (۱۳۷۴ تا ۱۴۰۵)](https://irdatahub.com/cpi/)
+* [نماگرهای اقتصادی بانک مرکزی (۱۳۷۸ تا ۱۴۰۴)](https://irdatahub.com/cbi/)
+* [آمار ماهانه‌ی چک‌های وصولی و برگشتی (۱۳۹۶ تا ۱۴۰۵)](https://irdatahub.com/cbi/cheques/)
+* [کارت‌های بانکی و تراکنش‌های آن‌ها به تفکیک بانک (۱۳۸۶ تا ۱۴۰۴)](https://irdatahub.com/cbi/cards/)
+* [گزارش‌های ماهانه‌ی شاپرک از تراکنش‌های کارتی (۱۳۹۴ تا ۱۴۰۵)](https://irdatahub.com/cbi/shaparak/)
+* [صادرات و واردات ایران، آمار گمرک (۱۳۷۱ تا ۱۴۰۴)](https://irdatahub.com/irica/)
+* [گزارش‌های ماهانه‌ی بازار سرمایه، بورس و فرابورس (۱۳۹۵ تا ۱۴۰۵)](https://irdatahub.com/seo/capital-market/)
+* [شاخص مدیران خرید (شامخ)، سری ماهانه (۱۳۹۷ تا ۱۴۰۵)](https://irdatahub.com/shamekh/)
+* [آمار کارگاه‌های صنعتی ۱۰ نفر کارکن و بیشتر (۱۳۸۱ تا ۱۴۰۲)](https://irdatahub.com/industry-10plus/)
 
 ## Environment
 * [زلزله در ایران](https://www.kaggle.com/datasets/mehrdat/irans-earthquakes)
