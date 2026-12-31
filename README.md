@@ -138,6 +138,7 @@ A collective list of Iranian/Persian Datasets.
 * [علائم ترافیکی و راهنمایی‌رانندگی ایران](https://www.kaggle.com/datasets/saraparsaseresht/persian-traffic-sign-dataset-ptsd)
 * [تصاویر با توضیحات فارسی](https://www.kaggle.com/datasets/navidkanaani/coco-2017-farsi)
 * [تصاویر ماشین‌های ایرانی](https://www.kaggle.com/datasets/usefashrfi/iran-used-cars-dataset)
+* [SemMem — به‌یادماندنی‌بودن تصاویر برای بزرگسالان ایرانی](https://github.com/amirshnll/image-meorability-based-on-local-images)
 ## Movies
 * [لیست فیلم و سریال ایرانی](https://www.kaggle.com/datasets/mohammad26845/persian-movie-dataset-english-persian)
 * [لیست فیلم و سریال ایرانی از فیلیمو](https://www.kaggle.com/datasets/arianghasemi/iranian-movies)
